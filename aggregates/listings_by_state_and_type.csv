@@ -1,0 +1,26 @@
+state_code,state,property_type,listings
+09,Ciudad de México,Departamento,88
+09,Ciudad de México,Casa,68
+09,Ciudad de México,Terreno,15
+09,Ciudad de México,Otro,6
+09,Ciudad de México,Rancho / Finca,5
+12,Guerrero,Casa,4
+12,Guerrero,Departamento,3
+13,Hidalgo,Terreno,1
+15,Estado de México,Casa,23
+15,Estado de México,Departamento,9
+15,Estado de México,Terreno,9
+15,Estado de México,Rancho / Finca,4
+15,Estado de México,Otro,1
+17,Morelos,Departamento,11
+17,Morelos,Casa,6
+17,Morelos,Rancho / Finca,4
+17,Morelos,Otro,3
+20,Oaxaca,Casa,4
+20,Oaxaca,Otro,1
+20,Oaxaca,Terreno,1
+21,Puebla,Casa,2
+21,Puebla,Rancho / Finca,2
+21,Puebla,Terreno,1
+29,Tlaxcala,Rancho / Finca,1
+,Not stated,Rancho / Finca,1

@@ -1,0 +1,32 @@
+column,data_type,description,non_null_pct_full_file
+id,string,"Row identifier of this copy, made by Noctivel. It is not the source's listing number, cannot be turned back into a web address and differs from the identifier of the same row in any other copy or in the full dataset.",100
+operation_type,string,"Operation as the source states it: Venta (sale), Renta (rent) or 'Venta y renta'.",100
+property_type,string,"Property type in a short common vocabulary (Casa, Casa en condominio, Departamento, Terreno, Local comercial, Oficina, Bodega / Nave industrial, Edificio, Rancho / Finca, Hotel, Consultorio, Desarrollo, Plaza / Centro comercial, Otro).",100
+property_type_source,string,Property type label exactly as the source publishes it.,100
+price_amount,float,"Asking price: the source's peso figure when it gives one, otherwise its dollar figure. A value with 10 or more integer digits is not credible and is left empty (none in the full file).",100
+price_currency,string,"MXN or USD, as the source states it. Prices are not converted.",100
+location_state,string,"State normalized to the 32 federal entities and corrected by Noctivel where the source's state field is wrong: 'México' is read as Estado de México unless the source's city field names another state (empty if its district field then says Estado de México); an empty state is taken from the city field when that names a state; 'Ciudad de México' with an Estado de México postal code, and a city or district of Estado de México, becomes Estado de México. Counts in the README of the full dataset.",99.63
+location_municipality,string,"Municipality (or Mexico City borough), name as in CONAPO's list of municipalities (2020 marginalization index).",83.52
+location_municipality_code,string,"Five-digit official (INEGI) municipality code, as in CONAPO's list of municipalities (2020 marginalization index).",83.52
+location_municipality_method,string,"How the municipality was assigned: 'source_name' (the source names the municipality, or puts there a locality that the alias table in the README of the full dataset places inside a single municipality of that state) or 'source_city_name' (the source gives no municipality: it is assigned only where the city name the source gives is that of a single official municipality of that state, in full or in its short or long form, or is a locality in the alias table in the README of the full dataset; not checked against the coordinates). Names are compared ignoring accents, case and punctuation. In 14 rows of the full file the match is a short or long form of the official name ('Naucalpan' for 'Naucalpan de Juárez', or the name without 'La' or 'El'), accepted only when a single municipality of the state fits; in 0 rows it comes from the alias table, whose entries apply only within their own state.",83.52
+location_city,string,City or locality as the source names it (not a municipality). Values shaped like a street or house number were emptied.,95.6
+location_neighborhood,string,"Colonia / neighborhood as the source writes it, not normalized. Values shaped like a street or house number were emptied.",17.95
+location_postal_code,string,"Five-digit postal code, as published. For Mexico City, a leading zero the source had lost is restored.",92.67
+latitude,float,"Latitude as the source publishes it (not verified against the address). A placeholder point of the source, not the property's, is left empty (11 rows in the full file; see the README of the full dataset).",86.45
+longitude,float,"Longitude as the source publishes it (not verified against the address). A placeholder point of the source, not the property's, is left empty (11 rows in the full file; see the README of the full dataset).",86.45
+bedrooms,integer,Bedrooms as published. 0 or blank in the source is delivered empty.,94.14
+bathrooms,float,Full bathrooms as published. 0 or blank in the source is delivered empty.,92.31
+half_bathrooms,integer,Half bathrooms as published. 0 or blank in the source is delivered empty.,76.56
+parking_spaces,integer,Parking spaces. 0 or blank in the source is delivered empty (none or not stated).,54.21
+area_built_m2,float,Interior size in square metres. A value with 10 or more integer digits is not credible and is left empty (none in the full file).,91.21
+area_land_m2,float,Lot size in square metres (figures in hectares converted). On apartments it may be total area. A value with 10 or more integer digits is not credible and is left empty (none in the full file).,76.19
+year_built,integer,"Construction year as published, from 1500 to 2030.",45.42
+published_date,date,Date the source records as 'listed on'.,100
+collected_at,datetime,"When Noctivel's software last saved the listing (local time, Mexico); the facts in the row are from that visit.",100
+flag_price_removed,integer,1 when the source's price field held a value of 10 or more digits; it was removed because it is not a credible price and may be a phone number. It is 0 on every row of the full file.,100
+flag_currency_uncertain,integer,1 when the peso and dollar figures imply an exchange rate outside 15 to 22.,100
+flag_area_anomaly,integer,"1 when an area is negative, tiny or huge, or the hectare figure is not reliable (left empty).",100
+flag_bedrooms_default,integer,"1 when a listing of five non-residential types (land, office, shop, warehouse, building) carries bedrooms; check before using.",100
+flag_no_coordinates,integer,1 when there are no coordinates.,100
+flag_coords_outside_mexico,integer,1 when the coordinates fall outside Mexico's bounding box.,100
+flag_state_unresolved,integer,1 when the published state is empty or is not one of the 32 entities.,100

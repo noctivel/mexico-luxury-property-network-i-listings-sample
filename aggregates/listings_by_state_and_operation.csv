@@ -1,0 +1,13 @@
+state_code,state,operation_type,listings
+09,Ciudad de México,Venta,165
+09,Ciudad de México,Renta,17
+12,Guerrero,Venta,7
+13,Hidalgo,Venta,1
+15,Estado de México,Venta,43
+15,Estado de México,Renta,3
+17,Morelos,Venta,24
+20,Oaxaca,Venta,5
+20,Oaxaca,Renta,1
+21,Puebla,Venta,5
+29,Tlaxcala,Venta,1
+,Not stated,Venta,1

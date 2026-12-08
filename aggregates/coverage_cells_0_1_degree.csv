@@ -1,0 +1,4 @@
+cell_lat,cell_lon,class_all,class_sale,class_rent
+19.35,-99.25,2,2,0
+19.45,-99.25,1,1,0
+19.45,-99.15,1,1,0
